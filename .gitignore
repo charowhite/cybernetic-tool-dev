@@ -1,0 +1,7 @@
+node_modules/
+tmp/
+.tmp/
+*.log
+*.mutbak
+.DS_Store
+Thumbs.db
