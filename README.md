@@ -89,3 +89,9 @@ cybernetic-tool-dev/
     ├── chrome-mv3-jsdom-testing/          # 辅技能 2（已脱敏 + 对齐 4留4砍瘦身版）
     └── regression-guard-falsification/    # 辅技能 3（已脱敏跨机版）
 ```
+
+---
+
+## 五、许可证（License）
+
+本仓库采用 **[MIT Non-Commercial License (MIT-NC)](./LICENSE)** 授权：允许个人、学习、科研及非商业用途自由使用、修改与分发；任何商业用途需事先获得著作权人书面授权。
